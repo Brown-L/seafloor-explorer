@@ -1,0 +1,14 @@
+# Blender 備份檔
+*.blend1
+*.blend2
+
+# 壓縮檔與暫存檔
+*.zip
+*.tmp
+
+# 系統產生的檔案
+Thumbs.db
+.DS_Store
+
+# 編輯器設定
+.vscode/
